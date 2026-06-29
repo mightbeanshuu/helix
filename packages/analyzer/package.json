@@ -22,7 +22,7 @@
   "dependencies": {
     "@helix/shared": "workspace:*",
     "@helix/parser": "workspace:*",
-    "isomorphic-git": "^1.27.0"
+    "isomorphic-git": "^1.38.5"
   },
   "devDependencies": {
     "typescript": "^5.6.0",
