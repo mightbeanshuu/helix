@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@helix/shared": "workspace:*",
-    "@anthropic-ai/sdk": "^0.32.0",
+    "@anthropic-ai/sdk": "^0.115.0",
     "zod": "^3.23.8"
   },
   "devDependencies": {
